@@ -4,7 +4,7 @@
 * Phone
 * Image
 
-## View Clients
+### View Clients
 * Edit Client
 * Delete Client Details
 
