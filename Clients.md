@@ -1,4 +1,6 @@
 ## Clients
+
+### Adding Clients
 * Name
 * Email
 * Phone
